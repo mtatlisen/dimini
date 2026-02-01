@@ -1,43 +1,75 @@
-# Astro Starter Kit: Minimal
+# Dimini - Mini Depozito İade Makinası
 
-```sh
-npm create astro@latest -- --template minimal
+**Türkiye'nin İlk Mini Depozito Makinası** için landing page.
+
+🌐 **Site:** https://dimini.com.tr
+
+## Hakkında
+
+Dimini, küçük marketler için tasarlanmış kompakt (50cm genişlik) depozito iade makinasıdır. %100 Türkiye'de üretilmektedir.
+
+**Marka:** Dimsan A.Ş.
+
+## Teknolojiler
+
+- **Framework:** [Astro](https://astro.build/)
+- **CSS:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **Hosting:** [Cloudflare Pages](https://pages.cloudflare.com/)
+- **Tasarım:** Vintage İtalyan teması
+
+## Geliştirme
+
+```bash
+# Bağımlılıkları yükle
+npm install
+
+# Geliştirme sunucusunu başlat
+npm run dev
+
+# Production build
+npm run build
+
+# Build önizleme
+npm run preview
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Proje Yapısı
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
+```
 /
 ├── public/
+│   ├── logo.png          # Ana logo (Vespa)
+│   ├── hero-video.mp4    # Hero video
+│   └── favicon.svg
 ├── src/
-│   └── pages/
-│       └── index.astro
+│   ├── components/
+│   │   ├── Header.astro
+│   │   ├── Hero.astro
+│   │   ├── Product.astro
+│   │   ├── Features.astro
+│   │   ├── WhyDimini.astro
+│   │   ├── MadeInTurkey.astro
+│   │   ├── Contact.astro
+│   │   └── Footer.astro
+│   ├── layouts/
+│   │   └── Layout.astro
+│   ├── pages/
+│   │   └── index.astro
+│   └── styles/
+│       └── global.css
 └── package.json
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Deploy
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+Site Cloudflare Pages üzerinde otomatik deploy edilmektedir.
 
-Any static assets, like images, can be placed in the `public/` directory.
+```bash
+# Manuel deploy
+npm run build
+npx wrangler pages deploy dist --project-name dimini
+```
 
-## 🧞 Commands
+## Lisans
 
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+© 2024 Dimsan A.Ş. Tüm hakları saklıdır.
