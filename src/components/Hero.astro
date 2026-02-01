@@ -1,0 +1,153 @@
+---
+// Hero Component - Conversion Optimized
+// Vintage Italian Design with Clear Value Proposition
+---
+
+<section class="relative min-h-screen flex items-center overflow-hidden">
+  <!-- Video Background -->
+  <div class="absolute inset-0 z-0">
+    <video
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      class="absolute inset-0 w-full h-full object-cover"
+      style="object-position: 55% center;"
+    >
+      <source src="/hero-video.mp4" type="video/mp4" />
+    </video>
+
+    <!-- Optimized Gradient Overlays -->
+    <!-- Left side: Strong overlay for text readability -->
+    <div class="absolute inset-0 bg-gradient-to-r from-cream via-cream/95 via-40% to-transparent"></div>
+    <!-- Bottom fade for depth -->
+    <div class="absolute inset-0 bg-gradient-to-t from-cream/90 via-transparent to-cream/30"></div>
+    <!-- Subtle vignette effect -->
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_50%,transparent_30%,rgba(245,240,232,0.4)_100%)]"></div>
+  </div>
+
+  <!-- Decorative Italian Flag Accents -->
+  <div class="absolute inset-0 pointer-events-none z-10">
+    <div class="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-italia-green via-italia-green/30 to-transparent"></div>
+    <div class="absolute top-0 right-0 w-1 h-full bg-gradient-to-b from-italia-red via-italia-red/30 to-transparent"></div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="relative z-20 w-full">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 lg:px-16 py-20 pt-28 md:pt-32">
+      <div class="max-w-2xl">
+
+          <!-- Micro-badge: Category Identifier -->
+          <div class="inline-flex items-center gap-2 px-4 py-2 bg-italia-green/10 border border-italia-green/20 rounded-full mb-6 animate-fade-up">
+            <span class="w-2 h-2 bg-italia-green rounded-full animate-pulse"></span>
+            <span class="text-sm font-medium text-italia-green tracking-wide">Türkiye'nin İlk Mini Depozito Makinası</span>
+          </div>
+
+          <!-- Primary Headline -->
+          <h1 class="heading-display text-4xl md:text-5xl lg:text-6xl text-espresso mb-4 animate-fade-up stagger-1">
+            Küçük Alana,
+            <span class="block text-italia-green">Büyük Kazanç</span>
+          </h1>
+
+          <!-- Subheadline: Pain Point + Solution -->
+          <p class="text-body text-lg md:text-xl text-espresso/80 mb-8 max-w-lg animate-fade-up stagger-2">
+            <strong class="text-espresso">50 cm genişlikle</strong> marketinize sığar,
+            <strong class="text-italia-green">%100 yerli üretim</strong> ile güvende olursunuz.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4 mb-10 animate-fade-up stagger-3">
+            <a href="#iletisim" class="btn-primary text-lg group">
+              <span>Ücretsiz Keşif Randevusu</span>
+              <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </a>
+            <a href="#urun" class="btn-secondary text-lg group">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              <span>Ürünü İncele</span>
+            </a>
+          </div>
+
+          <!-- Trust Indicators: Above the fold, compact -->
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-3 animate-fade-up stagger-4">
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 bg-italia-green/10 rounded-full flex items-center justify-center">
+                <svg class="w-4 h-4 text-italia-green" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+              </div>
+              <span class="text-sm font-medium text-espresso">Türkiye Üretimi</span>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 bg-gold/10 rounded-full flex items-center justify-center">
+                <svg class="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+              </div>
+              <span class="text-sm font-medium text-espresso">2 Yıl Garanti</span>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 bg-italia-red/10 rounded-full flex items-center justify-center">
+                <svg class="w-4 h-4 text-italia-red" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-2 0c0 .993-.241 1.929-.668 2.754l-1.524-1.525a3.997 3.997 0 00.078-2.183l1.562-1.562C15.802 8.249 16 9.1 16 10zm-5.165 3.913l1.58 1.58A5.98 5.98 0 0110 16a5.976 5.976 0 01-2.516-.552l1.562-1.562a4.006 4.006 0 001.789.027zm-4.677-2.796a4.002 4.002 0 01-.041-2.08l-.08.08-1.53-1.533A5.98 5.98 0 004 10c0 .954.223 1.856.619 2.657l1.54-1.54zm1.088-6.45A5.974 5.974 0 0110 4c.954 0 1.856.223 2.657.619l-1.54 1.54a4.002 4.002 0 00-2.346.033L7.246 4.668zM12 10a2 2 0 11-4 0 2 2 0 014 0z" clip-rule="evenodd"/>
+                </svg>
+              </div>
+              <span class="text-sm font-medium text-espresso">7/24 Destek</span>
+            </div>
+          </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Indicator - Hidden on mobile to save space -->
+  <div class="absolute bottom-24 md:bottom-28 left-1/2 transform -translate-x-1/2 z-20 hidden md:block">
+    <a href="#urun" class="group flex flex-col items-center gap-1 text-espresso/40 hover:text-italia-green transition-colors">
+      <span class="text-xs heading-accent tracking-wider">Keşfedin</span>
+      <div class="w-6 h-10 border-2 border-current rounded-full flex justify-center pt-2">
+        <div class="w-1.5 h-1.5 bg-current rounded-full animate-bounce"></div>
+      </div>
+    </a>
+  </div>
+
+  <!-- Stats Bar: Social Proof -->
+  <div class="absolute bottom-0 left-0 right-0 z-20 bg-gradient-to-t from-cream via-cream/95 to-transparent pt-12 pb-4 md:pt-16 md:pb-6">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
+      <div class="flex flex-wrap justify-center md:justify-start gap-6 md:gap-12 text-center md:text-left">
+        <div class="animate-fade-up stagger-4">
+          <div class="text-2xl md:text-4xl font-bold text-italia-green heading-display">50+</div>
+          <div class="text-xs md:text-sm text-espresso/60">Aktif Kurulum</div>
+        </div>
+        <div class="animate-fade-up stagger-5">
+          <div class="text-2xl md:text-4xl font-bold text-gold heading-display">50cm</div>
+          <div class="text-xs md:text-sm text-espresso/60">Kompakt Genişlik</div>
+        </div>
+        <div class="animate-fade-up" style="animation-delay: 0.6s;">
+          <div class="text-2xl md:text-4xl font-bold text-italia-red heading-display">%100</div>
+          <div class="text-xs md:text-sm text-espresso/60">Yerli Üretim</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Ensure video covers properly on all devices */
+  @media (max-width: 1024px) {
+    video {
+      object-position: 60% center !important;
+    }
+  }
+
+  @media (max-width: 768px) {
+    video {
+      object-position: 65% center !important;
+    }
+  }
+</style>

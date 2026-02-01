@@ -1,0 +1,46 @@
+---
+// Dimini - Mini Depozito İade Makinası
+// Homepage - dimini.com.tr
+
+import Layout from '../layouts/Layout.astro'
+import Header from '../components/Header.astro'
+import Hero from '../components/Hero.astro'
+import Product from '../components/Product.astro'
+import Features from '../components/Features.astro'
+import WhyDimini from '../components/WhyDimini.astro'
+import MadeInTurkey from '../components/MadeInTurkey.astro'
+import Contact from '../components/Contact.astro'
+import Footer from '../components/Footer.astro'
+---
+
+<Layout
+  title="Dimini - Mini Depozito İade Makinası | Türkiye'de Üretim"
+  description="Türkiye'nin ilk mini depozito iade makinası. Yer sıkıntısı çeken marketlere özel kompakt tasarım. Dimsan güvencesiyle yerli üretim."
+>
+  <Header />
+
+  <main>
+    <Hero />
+
+    <!-- Section Divider -->
+    <div class="section-divider"></div>
+
+    <Product />
+
+    <Features />
+
+    <!-- Section Divider -->
+    <div class="section-divider"></div>
+
+    <WhyDimini />
+
+    <MadeInTurkey />
+
+    <!-- Section Divider -->
+    <div class="section-divider"></div>
+
+    <Contact />
+  </main>
+
+  <Footer />
+</Layout>
